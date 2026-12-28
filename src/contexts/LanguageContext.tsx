@@ -98,16 +98,6 @@ const translations: Record<Language, Record<string, string>> = {
     // Footer
     'footer.rights': '© 2026 AutomateX. All rights reserved.',
 
-    // Placeholders
-    'ph.hero': '[ Replace with a system-oriented illustration or dashboard-style composition in Framer Motion or an Image block. ]',
-    'ph.chat': '[ Visual Placeholder: Chat UI / WhatsApp Interface ]',
-    'ph.nodes': '[ Visual Placeholder: Make/Zapier Style Nodes ]',
-    'ph.web': '[ Visual Placeholder: Wireframe or Browser Mockup ]',
-    'ph.funnel': '[ Visual Placeholder: Form or Funnel Graphic ]',
-    'ph.dash': '[ Visual Placeholder: Kanban Board or Chart ]',
-    'ph.video': '[ Visual Placeholder: Video Player or Docs Graphic ]',
-    'ph.cred': 'Replace this block with a clean, high-quality image of the founder, a professional team snapshot, or a credibility-inducing system architecture graphic.',
-    'ph.ui': '[ USER INSTRUCTION ]'
   },
   ar: {
     // Nav
@@ -196,16 +186,6 @@ const translations: Record<Language, Record<string, string>> = {
     // Footer
     'footer.rights': '© 2026 AutomateX. جميع الحقوق محفوظة.',
 
-    // Placeholders
-    'ph.hero': '[ استبدل هذا برسوم توضيحية للأنظمة أو نمط لوحة معلومات تم تصميمه بواسطة Framer Motion ]',
-    'ph.chat': '[ مكان بصري: واجهة دردشة أو واتساب ]',
-    'ph.nodes': '[ مكان بصري: هيكل العقد البرمجية لـ Make/Zapier ]',
-    'ph.web': '[ مكان بصري: تصميم هيكل موقع أو متصفح ]',
-    'ph.funnel': '[ مكان بصري: رسم بياني لنموذج أو قمع تسويقي ]',
-    'ph.dash': '[ مكان بصري: لوحة مهام أو رسم بياني إحصائي ]',
-    'ph.video': '[ مكان بصري: مشغل فيديو أو تصميمات وثائقية ]',
-    'ph.cred': 'استبدل هذه الكتلة بصورة نظيفة للمؤسس، لقطة احترافية لفريق العمل، أو رسم معماري لنظام يزيد من الثقة والمصداقية.',
-    'ph.ui': '[ تعليمات المستخدم ]'
   }
 };
 

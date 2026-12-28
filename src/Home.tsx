@@ -59,23 +59,6 @@ const AXLogo = () => {
   );
 };
 
-// --- Abstract Pulse Graphic ---
-const SkeletonPulse = ({ text }: { text: string }) => (
-    <div className="w-full h-full min-h-[120px] rounded-xl border border-primary/10 bg-primary/5 flex items-center justify-center relative overflow-hidden">
-        <motion.div 
-            animate={{ scale: [1, 1.2, 1], opacity: [0.3, 0.6, 0.3] }}
-            transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}
-            className="absolute w-24 h-24 rounded-full bg-primary/20 blur-xl"
-        />
-        <motion.div 
-            animate={{ rotate: 360 }}
-            transition={{ duration: 20, repeat: Infinity, ease: "linear" }}
-            className="absolute inset-[-50%] border-[1px] border-dashed border-primary/20 rounded-full opacity-50"
-        />
-        <span className="text-xs text-muted-foreground font-mono z-10 text-center max-w-[80%]">{text}</span>
-    </div>
-)
-
 // --- Bento Card upgraded with Mouse Glow ---
 const BentoCardBlock = ({ children, className = "" }: { children:React.ReactNode, className?:string }) => {
     const cardRef = useRef<HTMLDivElement>(null);
@@ -127,7 +110,7 @@ export default function Home() {
   const yHero = useTransform(scrollYProgress, [0, 1], [0, 400]);
   const opacityHero = useTransform(scrollYProgress, [0, 0.5], [1, 0]);
 
-  const whatsappNumber = "+218912345678";
+  const whatsappNumber = "218918956478";
   const whatsappUrl = `https://wa.me/${whatsappNumber}`;
 
   return (
@@ -200,19 +183,6 @@ export default function Home() {
             </motion.div>
           </motion.div>
         </motion.div>
-
-        {/* HERO VISUAL PLACEHOLDER */}
-        <motion.div 
-            initial={{ opacity: 0, scale: 0.95 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 1, delay: 0.4 }}
-            className="w-full max-w-5xl mx-auto mt-16 z-20"
-        >
-            <div className="w-full h-80 md:h-[500px] border border-border bg-card/50 rounded-3xl flex flex-col items-center justify-center p-8 backdrop-blur-sm shadow-2xl relative overflow-hidden group">
-                <SkeletonPulse text={t('ph.hero')} />
-                <div className="absolute bottom-0 w-full h-32 bg-gradient-to-t from-background to-transparent pointer-events-none" />
-            </div>
-        </motion.div>
       </section>
 
       {/* Trust/Capability Strip (Animated Marquee) */}
@@ -260,12 +230,12 @@ export default function Home() {
             className="grid md:grid-cols-2 lg:grid-cols-3 gap-6"
           >
             {[
-                { icon: MessageSquare, title: t('services.c1.title'), desc: t('services.c1.desc'), ph: t('ph.chat') },
-                { icon: Workflow, title: t('services.c2.title'), desc: t('services.c2.desc'), ph: t('ph.nodes') },
-                { icon: Globe, title: t('services.c3.title'), desc: t('services.c3.desc'), ph: t('ph.web') },
-                { icon: Zap, title: t('services.c4.title'), desc: t('services.c4.desc'), ph: t('ph.funnel') },
-                { icon: LayoutDashboard, title: t('services.c5.title'), desc: t('services.c5.desc'), ph: t('ph.dash') },
-                { icon: GraduationCap, title: t('services.c6.title'), desc: t('services.c6.desc'), ph: t('ph.video') },
+                { icon: MessageSquare, title: t('services.c1.title'), desc: t('services.c1.desc') },
+                { icon: Workflow, title: t('services.c2.title'), desc: t('services.c2.desc') },
+                { icon: Globe, title: t('services.c3.title'), desc: t('services.c3.desc') },
+                { icon: Zap, title: t('services.c4.title'), desc: t('services.c4.desc') },
+                { icon: LayoutDashboard, title: t('services.c5.title'), desc: t('services.c5.desc') },
+                { icon: GraduationCap, title: t('services.c6.title'), desc: t('services.c6.desc') },
             ].map((card, i) => (
                 <motion.div key={i} variants={fadeUpItem}>
                     <BentoCardBlock className="h-full">
@@ -274,7 +244,6 @@ export default function Home() {
                             <h3 className="text-xl font-bold mb-3 text-foreground">{card.title}</h3>
                             <p className="text-muted-foreground leading-relaxed mb-6">{card.desc}</p>
                         </div>
-                        <SkeletonPulse text={card.ph} />
                     </BentoCardBlock>
                 </motion.div>
             ))}
@@ -367,13 +336,9 @@ export default function Home() {
       <section className="py-24 relative z-20 bg-card/60 border-y border-border">
         <div className="container max-w-4xl mx-auto px-4 text-center">
             <motion.h2 initial={{ opacity: 0 }} whileInView={{ opacity: 1 }} className="text-3xl md:text-4xl font-black mb-6 text-foreground">{t('cred.title')}</motion.h2>
-            <motion.p initial={{ opacity: 0 }} whileInView={{ opacity: 1 }} transition={{ delay: 0.1 }} className="text-xl text-muted-foreground leading-relaxed mb-12">
+            <motion.p initial={{ opacity: 0 }} whileInView={{ opacity: 1 }} transition={{ delay: 0.1 }} className="text-xl text-muted-foreground leading-relaxed">
                 {t('cred.subtitle')}
             </motion.p>
-            
-            <motion.div initial={{ scale: 0.95, opacity: 0 }} whileInView={{ scale: 1, opacity: 1 }} viewport={{ once: true }} className="w-full max-w-2xl mx-auto h-80 bg-background/80 border border-border rounded-3xl flex flex-col items-center justify-center p-6 text-center shadow-xl">
-                <SkeletonPulse text={t('ph.cred')} />
-            </motion.div>
         </div>
       </section>
 
