@@ -1,13 +1,14 @@
 # AutomateX website
 
-Bilingual (Arabic and English) website for AutomateX, an AI automation, website and training service based in Zuwara, Libya.
+Personal and freelance website of Mohamed Alezabi (AutomateX): websites, chatbots and AI training, from Zuwara, Libya. Arabic and English.
 
 **Live site:** [mohamedalezabi.github.io/automatexly.github.io](https://mohamedalezabi.github.io/automatexly.github.io/)
 
 ## What's in it
 
-- Portfolio of real projects, services, process and an about section, in Arabic (right to left) and English
-- Dark and light themes
+- Home page with Mohamed's photo, real projects (Tussna, Solan Travel, Almustashar chatbot, AI courses), services, about and contact, in Arabic (right to left) and English
+- All home page text lives in `src/content.ts`, so wording can be changed without touching the layout
+- Light theme by default (soft white and calm purple), with a dark theme toggle
 - Courses, lesson and resources pages (sample content, not linked from the site yet)
 - Admin page with Supabase sign-in and a role check
 - Automatic deployment to GitHub Pages

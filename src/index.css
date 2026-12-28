@@ -40,7 +40,7 @@
   --popover: #11111A;
   --popover-foreground: #F5F7FF;
 
-  --primary: #7C5CFF;
+  --primary: #6D5BD0;
   --primary-foreground: #F5F7FF;
 
   --secondary: #171724;
@@ -57,19 +57,19 @@
 
   --border: rgba(255, 255, 255, 0.08);
   --input: rgba(255, 255, 255, 0.08);
-  --ring: #7C5CFF;
+  --ring: #6D5BD0;
 
   --radius: 1.25rem;
 
   /* Brand Specific Dynamic Variables */
-  --brand-gradient-start: #7C5CFF;
-  --brand-gradient-end: #9D7CFF;
-  --brand-glow: rgba(124, 92, 255, 0.4);
+  --brand-gradient-start: #6D5BD0;
+  --brand-gradient-end: #8B7AE0;
+  --brand-glow: rgba(109, 91, 208, 0.35);
 }
 
 .light {
-  --background: #FAFAFC;
-  --foreground: #0A0A0F;
+  --background: #FBFAFE;
+  --foreground: #1C1830;
 
   --card: #FFFFFF;
   --card-foreground: #0A0A0F;
@@ -77,26 +77,26 @@
   --popover: #FFFFFF;
   --popover-foreground: #0A0A0F;
 
-  --primary: #7C5CFF;
+  --primary: #6D5BD0;
   --primary-foreground: #FFFFFF;
 
-  --secondary: #F0F2F8;
-  --secondary-foreground: #3A3A4A;
+  --secondary: #F3F0FB;
+  --secondary-foreground: #3A3550;
 
-  --muted: #F0F2F8;
-  --muted-foreground: #6A6A7A;
+  --muted: #F3F0FB;
+  --muted-foreground: #5E5873;
 
-  --accent: #F0F2F8;
+  --accent: #F3F0FB;
   --accent-foreground: #0A0A0F;
 
   --destructive: #FF5A7A;
   --destructive-foreground: #FFFFFF;
 
-  --border: rgba(0, 0, 0, 0.08);
-  --input: rgba(0, 0, 0, 0.08);
-  --ring: #7C5CFF;
+  --border: rgba(60, 40, 120, 0.12);
+  --input: rgba(60, 40, 120, 0.12);
+  --ring: #6D5BD0;
 
-  --brand-glow: rgba(124, 92, 255, 0.2);
+  --brand-glow: rgba(109, 91, 208, 0.18);
 }
 
 @layer base {
@@ -173,8 +173,8 @@
     z-index: -1;
     background:
       radial-gradient(ellipse at 50% 0%, var(--brand-glow) 0%, transparent 50%),
-      radial-gradient(ellipse at 80% 50%, rgba(0, 229, 255, 0.1) 0%, transparent 40%),
-      radial-gradient(ellipse at 20% 80%, rgba(255, 90, 122, 0.1) 0%, transparent 40%);
+      radial-gradient(ellipse at 80% 50%, rgba(139, 122, 224, 0.10) 0%, transparent 40%),
+      radial-gradient(ellipse at 20% 80%, rgba(180, 160, 240, 0.10) 0%, transparent 40%);
     opacity: 0.6;
     animation: aurora-shift 15s ease-in-out infinite alternate;
     pointer-events: none;
@@ -230,5 +230,21 @@
   .dynamic-island {
     @apply fixed top-6 left-1/2 -translate-x-1/2 z-50 bg-background/60 backdrop-blur-3xl border border-white/10 rounded-full px-6 py-3 flex items-center justify-between transition-all duration-300 shadow-2xl;
     box-shadow: 0 10px 40px -10px rgba(0, 0, 0, 0.8), inset 0 1px 1px rgba(255, 255, 255, 0.1);
+  }
+
+  /* Personal site: simple cards that work in light and dark */
+  .soft-card {
+    @apply bg-card border border-border rounded-[var(--radius)] overflow-hidden transition-shadow duration-300;
+    box-shadow: 0 1px 2px rgba(30, 20, 70, 0.04), 0 8px 24px -12px rgba(30, 20, 70, 0.12);
+  }
+
+  .soft-card:hover {
+    box-shadow: 0 1px 2px rgba(30, 20, 70, 0.05), 0 16px 36px -14px var(--brand-glow);
+  }
+
+  .hero-wash {
+    background:
+      radial-gradient(ellipse 80% 60% at 85% 0%, var(--brand-glow) 0%, transparent 60%),
+      radial-gradient(ellipse 60% 50% at 0% 100%, rgba(139, 122, 224, 0.08) 0%, transparent 60%);
   }
 }
