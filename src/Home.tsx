@@ -1,9 +1,9 @@
 import React, { useEffect, useRef, useState } from "react";
-import { Link } from "wouter";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { useTheme } from "@/contexts/ThemeContext";
 import { LanguageToggle } from "@/components/LanguageToggle";
 import { Button } from "@/components/ui/button";
+import { Work, About } from "@/components/Portfolio";
 import {
   MessageSquare,
   Workflow,
@@ -52,7 +52,7 @@ const AXLogo = () => {
         <span className="font-extrabold text-xl tracking-tighter z-10 text-foreground" style={{ fontFamily: 'Poppins' }}>AX</span>
         <div className="absolute -top-1 -right-1 w-4 h-4 bg-gradient-brand blur-sm" />
       </div>
-      <span className="text-2xl font-bold tracking-tight text-foreground flex items-center">
+      <span dir="ltr" className="text-2xl font-bold tracking-tight text-foreground hidden sm:flex items-center">
         Automate<span className="text-gradient">X</span>
       </span>
     </div>
@@ -123,14 +123,10 @@ export default function Home() {
         <AXLogo />
 
         <div className="hidden md:flex items-center gap-8 px-8">
+          <a href="#work" className="text-sm font-medium text-foreground/70 hover:text-foreground transition-colors">{t('nav.work')}</a>
           <a href="#services" className="text-sm font-medium text-foreground/70 hover:text-foreground transition-colors">{t('nav.services')}</a>
           <a href="#process" className="text-sm font-medium text-foreground/70 hover:text-foreground transition-colors">{t('nav.process')}</a>
-          <Link href="/courses" className="text-sm font-medium text-foreground/70 hover:text-foreground transition-colors cursor-pointer">
-            {t('nav.academy')}
-          </Link>
-          <Link href="/resources" className="text-sm font-medium text-foreground/70 hover:text-foreground transition-colors cursor-pointer">
-            {t('nav.resources')}
-          </Link>
+          <a href="#about" className="text-sm font-medium text-foreground/70 hover:text-foreground transition-colors">{t('nav.about')}</a>
         </div>
 
         <div className="flex items-center gap-3 relative z-20 pointer-events-auto">
@@ -178,7 +174,7 @@ export default function Home() {
             </motion.div>
             <motion.div whileHover={{ scale: 1.03 }} whileTap={{ scale: 0.97 }}>
                 <Button asChild size="lg" variant="outline" className="h-14 px-8 rounded-full border-border bg-background/50 backdrop-blur-md hover:bg-muted font-bold text-lg transition-all">
-                <a href="#services">{t('hero.cta.secondary')}</a>
+                <a href="#work">{t('hero.cta.secondary')}</a>
                 </Button>
             </motion.div>
           </motion.div>
@@ -210,6 +206,8 @@ export default function Home() {
             ))}
         </motion.div>
       </section>
+
+      <Work />
 
       {/* The systems we build */}
       <section id="services" className="py-32 relative z-20 bg-background/50">
@@ -332,15 +330,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Credibility */}
-      <section className="py-24 relative z-20 bg-card/60 border-y border-border">
-        <div className="container max-w-4xl mx-auto px-4 text-center">
-            <motion.h2 initial={{ opacity: 0 }} whileInView={{ opacity: 1 }} className="text-3xl md:text-4xl font-black mb-6 text-foreground">{t('cred.title')}</motion.h2>
-            <motion.p initial={{ opacity: 0 }} whileInView={{ opacity: 1 }} transition={{ delay: 0.1 }} className="text-xl text-muted-foreground leading-relaxed">
-                {t('cred.subtitle')}
-            </motion.p>
-        </div>
-      </section>
+      <About />
 
       {/* Final CTA */}
       <section className="py-32 relative z-20 bg-background">

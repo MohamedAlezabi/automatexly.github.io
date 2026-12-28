@@ -6,9 +6,9 @@ Bilingual (Arabic and English) website for AutomateX, an AI automation, website 
 
 ## What's in it
 
-- Landing page with services and process, in Arabic (right to left) and English
+- Portfolio of real projects, services, process and an about section, in Arabic (right to left) and English
 - Dark and light themes
-- Courses, lesson and resources pages (currently sample content)
+- Courses, lesson and resources pages (sample content, not linked from the site yet)
 - Admin page with Supabase sign-in and a role check
 - Automatic deployment to GitHub Pages
 

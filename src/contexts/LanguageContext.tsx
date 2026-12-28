@@ -15,15 +15,15 @@ const translations: Record<Language, Record<string, string>> = {
     // Nav
     'nav.services': 'Services',
     'nav.process': 'Process',
-    'nav.academy': 'Academy',
-    'nav.resources': 'Resources',
+    'nav.work': 'Work',
+    'nav.about': 'About',
     'nav.start': 'Start Now',
     
     // Hero
     'hero.title': 'Build the systems behind modern business',
     'hero.subtitle': 'AutomateX designs and deploys AI systems, automations, websites, and digital workflows that reduce manual work and improve execution.',
     'hero.cta.primary': 'Get a Proposal',
-    'hero.cta.secondary': 'Explore Services',
+    'hero.cta.secondary': 'See Our Work',
     
     // Strip
     'strip.ai': 'AI Systems',
@@ -85,9 +85,6 @@ const translations: Record<Language, Record<string, string>> = {
     'cases.i5': 'A chatbot that answers FAQs and captures qualified leads',
     'cases.i6': 'An admin dashboard that keeps operations visible and organized',
 
-    // Credibility
-    'cred.title': 'Built for practical execution',
-    'cred.subtitle': 'AutomateX combines strategy, systems thinking, design, and implementation to help businesses build digital infrastructure that actually gets used.',
 
     // CTA
     'cta.title': 'Need a smarter system behind your business?',
@@ -103,15 +100,15 @@ const translations: Record<Language, Record<string, string>> = {
     // Nav
     'nav.services': 'الخدمات',
     'nav.process': 'العملية',
-    'nav.academy': 'الأكاديمية',
-    'nav.resources': 'الموارد',
+    'nav.work': 'أعمالنا',
+    'nav.about': 'من أنا',
     'nav.start': 'ابدأ الآن',
     
     // Hero
     'hero.title': 'نبني الأنظمة التي تحرك الشركات الحديثة',
     'hero.subtitle': 'تقوم AutomateX بتصميم ونشر أنظمة الذكاء الاصطناعي، الأتمتة، المواقع الإلكترونية، وسير العمل الرقمي مما يقلل العمل اليدوي ويحسن الأداء.',
     'hero.cta.primary': 'احصل على عرض سعر',
-    'hero.cta.secondary': 'استكشف الخدمات',
+    'hero.cta.secondary': 'شاهد أعمالنا',
     
     // Strip
     'strip.ai': 'أنظمة الذكاء الاصطناعي',
@@ -173,9 +170,6 @@ const translations: Record<Language, Record<string, string>> = {
     'cases.i5': 'روبوت ذكي يجيب على الأسئلة الشائعة ويسجّل المهتمين فوراً',
     'cases.i6': 'لوحة تحكم إدارية تبقي مسار العمليات مرئيًا ومنظمًا ومتاحاً',
 
-    // Credibility
-    'cred.title': 'مُصمم للتنفيذ العملي والحقيقي',
-    'cred.subtitle': 'تجمع AutomateX بين التخطيط الاستراتيجي، التفكير النُظُمي، التصميم، والتنفيذ لمساعدة الشركات على بناء بنية تحتية رقمية يمكن استخدامها فعلياً وعلى نطاق واسع.',
 
     // CTA
     'cta.title': 'هل تحتاج إلى نظام أذكى خلف عملك؟',
