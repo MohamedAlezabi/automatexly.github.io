@@ -11,14 +11,18 @@ CREATE TABLE public.profiles (
 -- Protect profiles with Row Level Security (RLS)
 ALTER TABLE public.profiles ENABLE ROW LEVEL SECURITY;
 
-CREATE POLICY "Public profiles are viewable by everyone."
-  ON public.profiles FOR SELECT USING ( true );
+CREATE POLICY "Users can view own profile."
+  ON public.profiles FOR SELECT USING ( auth.uid() = id );
 
-CREATE POLICY "Users can insert their own profile."
-  ON public.profiles FOR INSERT WITH CHECK ( auth.uid() = id );
+-- No INSERT policy: the on_auth_user_created trigger below creates profiles.
 
 CREATE POLICY "Users can update own profile."
-  ON public.profiles FOR UPDATE USING ( auth.uid() = id );
+  ON public.profiles FOR UPDATE USING ( auth.uid() = id ) WITH CHECK ( auth.uid() = id );
+
+-- Users may edit their name but never their role.
+-- To make someone an admin, change the role from the Supabase SQL Editor.
+REVOKE INSERT, UPDATE ON public.profiles FROM anon, authenticated;
+GRANT UPDATE (full_name) ON public.profiles TO authenticated;
 
 -- 2. Courses Table
 CREATE TABLE public.courses (
