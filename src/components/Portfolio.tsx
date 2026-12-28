@@ -2,6 +2,7 @@ import React from 'react';
 import { ArrowUpRight, Github, Linkedin } from 'lucide-react';
 import { useLanguage } from '@/contexts/LanguageContext';
 import tussnaEn from '@/assets/tussna.webp';
+import mohamed from '@/assets/mohamed.webp';
 import tussnaAr from '@/assets/tussna-ar.webp';
 
 const copy = {
@@ -31,6 +32,7 @@ const copy = {
       days: ['Basics & Prompting', 'Content & Design', 'Video & Projects'],
       day: 'Day',
     },
+    aboutAlt: 'Mohamed Alezabi speaking on stage with a microphone',
     aboutTitle: 'Hi, I’m Mohamed Alezabi',
     aboutText: [
       'I’m the person behind AutomateX. I build websites and chatbots, and I teach people how to use AI in their daily work.',
@@ -63,6 +65,7 @@ const copy = {
       days: ['الأساسيات والأوامر', 'المحتوى والتصميم', 'الفيديو والمشاريع'],
       day: 'اليوم',
     },
+    aboutAlt: 'محمد العزابي يتحدث على المسرح ممسكًا بميكروفون',
     aboutTitle: 'مرحبًا، أنا محمد العزابي',
     aboutText: [
       'أنا مؤسس AutomateX. أبني المواقع وروبوتات المحادثة، وأدرّب الناس على استخدام الذكاء الاصطناعي في عملهم اليومي.',
@@ -139,12 +142,15 @@ export function About() {
   const link = 'inline-flex items-center gap-2 font-semibold text-foreground hover:text-primary transition-colors';
   return (
     <section id="about" className="py-24 relative z-20 bg-card/60 border-y border-border scroll-mt-20">
-      <div className="container max-w-3xl mx-auto px-4">
+      <div className="container max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-10 lg:gap-16 items-center">
+        <img src={mohamed} alt={c.aboutAlt} width={1000} height={915} loading="lazy" className="w-full rounded-3xl border border-border" />
+        <div>
         <h2 className="text-3xl md:text-5xl font-black tracking-tight mb-6 text-foreground">{c.aboutTitle}</h2>
         {c.aboutText.map((p) => <p key={p} className="text-xl text-muted-foreground leading-relaxed mb-4">{p}</p>)}
         <div className="flex flex-wrap gap-6 mt-8">
           <a className={link} href="https://github.com/MohamedAlezabi" target="_blank" rel="noopener noreferrer"><Github className="w-5 h-5" /> GitHub</a>
           <a className={link} href="https://www.linkedin.com/in/mohamedalezabi/" target="_blank" rel="noopener noreferrer"><Linkedin className="w-5 h-5" /> LinkedIn</a>
+        </div>
         </div>
       </div>
     </section>
