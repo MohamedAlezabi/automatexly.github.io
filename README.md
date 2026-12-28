@@ -2,7 +2,7 @@
 
 Bilingual (Arabic and English) website for AutomateX, an AI automation, website and training service based in Zuwara, Libya.
 
-**Domain:** [automatexly.com](https://automatexly.com)
+**Live site:** [mohamedalezabi.github.io/automatexly.github.io](https://mohamedalezabi.github.io/automatexly.github.io/)
 
 ## What's in it
 
