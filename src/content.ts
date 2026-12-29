@@ -8,6 +8,7 @@ export const ALMUSTASHAR_URL = 'https://almustashar-digital.com/';
 export const RPP_URL = 'https://github.com/MohamedAlezabi/Reverse-Prompting-Protocol';
 export const TUSSNA_URL = 'https://www.tussnaroadmap4women.com/';
 export const SOLAN_URL = 'https://solan-tourism.vercel.app/';
+export const CV_URL = `${import.meta.env.BASE_URL}Mohamed-Alezabi-CV.pdf`;
 
 export const content = {
   en: {
@@ -18,6 +19,7 @@ export const content = {
       text: 'I’m a freelance developer and AI trainer from Zuwara, Libya. I work in Arabic and English, with local businesses, training centers and community initiatives.',
       primary: 'Message me on WhatsApp',
       secondary: 'See my work',
+      cv: 'Download my CV',
       photoAlt: 'Mohamed Alezabi speaking with a microphone at an event',
     },
     work: {
@@ -112,6 +114,7 @@ export const content = {
       text: 'مطوّر مستقل ومدرّب في الذكاء الاصطناعي من زوارة، ليبيا. أعمل بالعربية والإنجليزية مع الشركات المحلية ومراكز التدريب والمبادرات المجتمعية.',
       primary: 'راسلني على واتساب',
       secondary: 'شاهد أعمالي',
+      cv: 'حمّل سيرتي الذاتية',
       photoAlt: 'محمد العزابي يتحدث بالميكروفون في إحدى الفعاليات',
     },
     work: {

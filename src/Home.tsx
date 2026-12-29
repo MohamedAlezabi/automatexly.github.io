@@ -14,9 +14,10 @@ import {
   X,
   Moon,
   Sun,
+  Download,
 } from "lucide-react";
 import { motion } from "framer-motion";
-import { content, WHATSAPP_URL, GITHUB_URL, LINKEDIN_URL, TUSSNA_URL, SOLAN_URL, ALMUSTASHAR_URL, RPP_URL } from "@/content";
+import { content, WHATSAPP_URL, GITHUB_URL, LINKEDIN_URL, TUSSNA_URL, SOLAN_URL, ALMUSTASHAR_URL, RPP_URL, CV_URL } from "@/content";
 import portrait from "@/assets/mohamed-portrait.webp";
 import tussnaEn from "@/assets/tussna.webp";
 import tussnaAr from "@/assets/tussna-ar.webp";
@@ -156,6 +157,11 @@ export default function Home() {
               <Button asChild size="lg" variant="outline" className="h-12 rounded-full font-semibold text-base">
                 <a href="#work">{c.hero.secondary}</a>
               </Button>
+              <Button asChild size="lg" variant="outline" className="h-12 rounded-full font-semibold text-base">
+                <a href={CV_URL} download="Mohamed-Alezabi-CV.pdf">
+                  <Download className="w-5 h-5 me-2" /> {c.hero.cv}
+                </a>
+              </Button>
             </div>
           </motion.div>
           <motion.div initial={{ opacity: 0, scale: 0.97 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.6, delay: 0.1 }} className="max-w-sm md:max-w-none mx-auto w-full">
@@ -294,7 +300,8 @@ export default function Home() {
                 <MessageSquare className="w-5 h-5 me-2" /> {c.contact.whatsapp}
               </a>
             </Button>
-            <div className="flex justify-center gap-6 mt-8">
+            <div className="flex flex-wrap justify-center gap-6 mt-8">
+              <a className={linkStyle} href={CV_URL} download="Mohamed-Alezabi-CV.pdf"><Download className="w-5 h-5" /> {c.hero.cv}</a>
               <a className={linkStyle} href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer"><Linkedin className="w-5 h-5" /> LinkedIn</a>
               <a className={linkStyle} href={GITHUB_URL} target="_blank" rel="noopener noreferrer"><Github className="w-5 h-5" /> GitHub</a>
             </div>
