@@ -9,7 +9,7 @@ Personal and freelance website of Mohamed Alezabi (AutomateX): websites, chatbot
 - Home page with Mohamed's photo, real projects (Tussna, Solan Travel, Almustashar chatbot, AI courses), services, about and contact, in Arabic (right to left) and English
 - All home page text lives in `src/content.ts`, so wording can be changed without touching the layout
 - Light theme by default (soft white and calm purple), with a dark theme toggle
-- Courses, lesson and resources pages (sample content, not linked from the site yet)
+- Courses, lesson and resources pages (sample content, kept in the code but not reachable on the live site)
 - Admin page with Supabase sign-in and a role check
 - Automatic deployment to GitHub Pages
 
@@ -33,4 +33,4 @@ Run `supabase/schema.sql` in the Supabase SQL Editor for a new project. If you a
 
 ## Author
 
-Mohamed Alezabi · [GitHub](https://github.com/MohamedAlezabi) · [LinkedIn](https://www.linkedin.com/in/mohamedalezabi/)
+Mohamed Alezabi · [GitHub](https://github.com/MohamedAlezabi) · [LinkedIn](https://www.linkedin.com/in/malezabi/)
