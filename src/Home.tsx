@@ -105,6 +105,7 @@ export default function Home() {
     { href: "#work", label: c.nav.work },
     { href: "#services", label: c.nav.services },
     { href: "#about", label: c.nav.about },
+    { href: `${import.meta.env.BASE_URL}proof`, label: language === "ar" ? "شواهد" : "Proof" },
     { href: "#contact", label: c.nav.contact },
   ];
   const serviceIcons = [Globe, MessageSquare, GraduationCap];
@@ -174,6 +175,9 @@ export default function Home() {
       <section id="work" className="py-20 md:py-28 scroll-mt-16">
         <div className="container max-w-6xl mx-auto px-4">
           <SectionTitle title={c.work.title} subtitle={c.work.subtitle} />
+          <a href={`${import.meta.env.BASE_URL}proof`} className={`${linkStyle} -mt-6 mb-10`}>
+            {language === "ar" ? "شاهد كل التدريبات وآراء العملاء" : "See all trainings and what clients say"} <ArrowUpRight className="w-4 h-4 rtl:-scale-x-100" />
+          </a>
 
           <SiteProject p={c.work.tussna} image={language === "ar" ? tussnaAr : tussnaEn} url={TUSSNA_URL} visit={c.work.visit} />
           <SiteProject p={c.work.solan} image={solan} url={SOLAN_URL} visit={c.work.visit} reverse />
