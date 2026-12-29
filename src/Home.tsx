@@ -17,7 +17,8 @@ import {
   Download,
 } from "lucide-react";
 import { motion } from "framer-motion";
-import { content, WHATSAPP_URL, GITHUB_URL, LINKEDIN_URL, TUSSNA_URL, SOLAN_URL, ALMUSTASHAR_URL, RPP_URL, CV_URL } from "@/content";
+import { Link } from "wouter";
+import { content, COURSE_WAITLIST_URL, WHATSAPP_URL, GITHUB_URL, LINKEDIN_URL, TUSSNA_URL, SOLAN_URL, ALMUSTASHAR_URL, RPP_URL, CV_URL } from "@/content";
 import portrait from "@/assets/mohamed-portrait.webp";
 import tussnaEn from "@/assets/tussna.webp";
 import tussnaAr from "@/assets/tussna-ar.webp";
@@ -119,6 +120,7 @@ export default function Home() {
             {navLinks.map((l) => (
               <a key={l.href} href={l.href} className="text-sm font-medium text-foreground/70 hover:text-foreground transition-colors">{l.label}</a>
             ))}
+            <Link href="/course" className="text-sm font-medium text-foreground/70 hover:text-foreground transition-colors">{c.nav.course}</Link>
           </div>
           <div className="flex items-center gap-1 sm:gap-2">
             <ThemeToggle />
@@ -136,6 +138,7 @@ export default function Home() {
             {navLinks.map((l) => (
               <a key={l.href} href={l.href} onClick={() => setMenuOpen(false)} className="py-3 font-medium text-foreground">{l.label}</a>
             ))}
+            <Link href="/course" className="py-3 font-medium text-foreground">{c.nav.course}</Link>
             <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="py-3 font-semibold text-primary">{c.nav.cta}</a>
           </div>
         )}
@@ -221,6 +224,22 @@ export default function Home() {
             <a href={RPP_URL} target="_blank" rel="noopener noreferrer" className={linkStyle}>
               <Github className="w-5 h-5" /> {c.work.rpp.visit}
             </a>
+          </motion.article>
+
+          <motion.article {...fadeUp} className="soft-card hero-wash p-8 mt-6 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+            <div className="max-w-2xl">
+              <Tag>{c.course.teaser.tag}</Tag>
+              <h3 className="text-2xl font-bold mt-2 mb-2 text-foreground">{c.course.teaser.title}</h3>
+              <p className="text-muted-foreground leading-relaxed">{c.course.teaser.desc}</p>
+            </div>
+            <div className="flex flex-col gap-3 shrink-0">
+              <Link href="/course" className={linkStyle}>
+                {c.course.teaser.link} <ArrowUpRight className="w-4 h-4 rtl:-scale-x-100" />
+              </Link>
+              <a href={COURSE_WAITLIST_URL} target="_blank" rel="noopener noreferrer" className="text-sm text-muted-foreground hover:text-primary transition-colors inline-flex items-center gap-2">
+                <MessageSquare className="w-4 h-4" /> {c.course.join}
+              </a>
+            </div>
           </motion.article>
         </div>
       </section>

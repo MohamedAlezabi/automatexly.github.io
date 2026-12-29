@@ -10,9 +10,13 @@ export const TUSSNA_URL = 'https://www.tussnaroadmap4women.com/';
 export const SOLAN_URL = 'https://solan-tourism.vercel.app/';
 export const CV_URL = `${import.meta.env.BASE_URL}Mohamed-Alezabi-CV.pdf`;
 
+// The waitlist button opens WhatsApp with this message ready to send.
+export const COURSE_WAITLIST_MESSAGE = 'السلام عليكم، نبي نسجّل في قائمة الانتظار لدورة الذكاء الاصطناعي أونلاين.';
+export const COURSE_WAITLIST_URL = `${WHATSAPP_URL}?text=${encodeURIComponent(COURSE_WAITLIST_MESSAGE)}`;
+
 export const content = {
   en: {
-    nav: { work: 'Work', services: 'Services', about: 'About', contact: 'Contact', cta: 'WhatsApp me' },
+    nav: { work: 'Work', services: 'Services', about: 'About', course: 'AI course', contact: 'Contact', cta: 'WhatsApp me' },
     hero: {
       eyebrow: 'Mohamed Alezabi · AutomateX',
       title: 'I build websites and chatbots, and I teach people to use AI.',
@@ -99,6 +103,58 @@ export const content = {
         { role: 'Professional Foundations', org: 'ALX', when: '2026' },
       ],
     },
+    course: {
+      pageTitle: 'Online AI course waitlist · Mohamed Alezabi',
+      back: 'Back to the main page',
+      teaser: {
+        tag: 'Coming soon',
+        title: 'My online AI course',
+        desc: 'I’m turning my classroom AI trainings into an online course in Arabic. Join the waitlist to hear when the first group opens.',
+        link: 'See the course and join the waitlist',
+      },
+      eyebrow: 'Online course · Coming soon',
+      title: 'AI for Everyone: from your first prompt to real work',
+      text: 'A practical AI course in Libyan Arabic, built from the trainings I’ve given in classrooms in Tripoli and Zuwara. You learn by doing, on your phone or laptop, one small skill at a time.',
+      join: 'Join the waitlist on WhatsApp',
+      joinNote: 'The button opens WhatsApp with a short message ready. Just press send.',
+      status: 'I’m preparing the lessons now. There’s no start date or price yet. I’ll message everyone on the waitlist first when the first group opens.',
+      forTitle: 'Who it’s for',
+      forText: 'People who are new to AI, or who use it and don’t get good results yet.',
+      forItems: ['Employees', 'University students', 'Small business owners', 'People who make content'],
+      formatTitle: 'How the lessons work',
+      format: [
+        'Short video lessons, 5 to 10 minutes each, one skill per lesson',
+        'In Libyan Arabic, with the tool names left in English',
+        'Made to follow on your phone',
+        'A short practice task at the end of every lesson',
+        'Every prompt I use is written out for you to copy',
+      ],
+      modulesTitle: 'What the course covers',
+      modulesSubtitle: 'Ten modules, from your first prompt to using AI in your work, your studies and your business.',
+      module: 'Module',
+      modules: [
+        { title: 'Start here: what AI really is', desc: 'How generative AI differs from a search engine, the AI you already use every day, common wrong ideas, and when to use ChatGPT, Claude or Gemini.' },
+        { title: 'Prompting basics', desc: 'What a prompt is, the six parts of a good one (role, task, context, format, tone and limits), and a template you can copy.' },
+        { title: 'Better prompts', desc: 'Tone and audience, teaching AI with examples, my two prompting frameworks RGISET and COFFEE, and improving an answer instead of starting over.' },
+        { title: 'AI at work', desc: 'Official emails, meeting minutes from messy notes, short decision memos, and working with your own files.' },
+        { title: 'Study and daily life on your phone', desc: 'A study helper that explains and quizzes you, planning your week, and your own prompt journal.' },
+        { title: 'Images and design', desc: 'How AI makes images, writing image prompts, making and editing images, social media posts and quick presentations.' },
+        { title: 'Short video and voice', desc: 'A simple recipe for short videos, a strong hook in the first seconds, Arabic AI voice and editing.' },
+        { title: 'AI for a small business', desc: 'From an idea to a simple business plan, a sales pitch, and what a WhatsApp chatbot can do for a Libyan shop.' },
+        { title: 'Workflows, skills and agents', desc: 'The steps from a single prompt to an AI agent, connecting your apps safely, and how to give an agent a task.' },
+        { title: 'Safety, checking and your final project', desc: 'What never to paste into AI, how to check what it gives you, and building your own pack of prompts for your work.' },
+      ],
+      teacherTitle: 'Who’s teaching',
+      teacherText: 'I’m Mohamed, a software engineer and AI trainer from Zuwara. This course comes from trainings I’ve already given in person, so the examples and exercises have been tested with real groups.',
+      teacherItems: [
+        'Six hands-on AI courses with Almustashar Digital in Tripoli',
+        'A workshop on AI tools and prompting for the Human Resources Development Fund at the Ministry of Labor (June 2026)',
+        'An AI course at the Tamazight Center (April 2025)',
+        'Courses with community centers in Zuwara',
+      ],
+      finalTitle: 'Want a place in the first group?',
+      finalText: 'Send me one message on WhatsApp and you’re on the list.',
+    },
     contact: {
       title: 'Have a project in mind?',
       text: 'Tell me what you need. WhatsApp is the fastest way to reach me.',
@@ -107,7 +163,7 @@ export const content = {
     footer: '© 2026 Mohamed Alezabi · AutomateX',
   },
   ar: {
-    nav: { work: 'أعمالي', services: 'خدماتي', about: 'عني', contact: 'تواصل', cta: 'راسلني' },
+    nav: { work: 'أعمالي', services: 'خدماتي', about: 'عني', course: 'دورة الذكاء الاصطناعي', contact: 'تواصل', cta: 'راسلني' },
     hero: {
       eyebrow: 'محمد العزابي · AutomateX',
       title: 'أبني المواقع وروبوتات المحادثة، وأعلّم الناس استخدام الذكاء الاصطناعي.',
@@ -193,6 +249,58 @@ export const content = {
         { role: 'دبلوم عالٍ في هندسة البرمجيات', org: 'المعهد العالي للعلوم والتقنية', when: '2025' },
         { role: 'برنامج الأسس المهنية', org: 'ALX', when: '2026' },
       ],
+    },
+    course: {
+      pageTitle: 'قائمة انتظار دورة الذكاء الاصطناعي أونلاين · محمد العزابي',
+      back: 'العودة إلى الصفحة الرئيسية',
+      teaser: {
+        tag: 'قريبًا',
+        title: 'دورتي للذكاء الاصطناعي أونلاين',
+        desc: 'أحوّل دوراتي الحضورية في الذكاء الاصطناعي إلى دورة أونلاين بالعربية. سجّل في قائمة الانتظار لتعرف متى تبدأ أول مجموعة.',
+        link: 'تعرّف على الدورة وسجّل في قائمة الانتظار',
+      },
+      eyebrow: 'دورة أونلاين · قريبًا',
+      title: 'الذكاء الاصطناعي للجميع: من أول برومبت لشغل حقيقي',
+      text: 'دورة عملية في الذكاء الاصطناعي باللهجة الليبية، مبنية على الدورات التي قدّمتها حضوريًا في طرابلس وزوارة. تتعلم بالتطبيق، من هاتفك أو حاسوبك، مهارة صغيرة في كل مرة.',
+      join: 'سجّل في قائمة الانتظار عبر واتساب',
+      joinNote: 'الزر يفتح واتساب ومعه رسالة قصيرة جاهزة. فقط اضغط إرسال.',
+      status: 'أجهّز الدروس الآن. لا يوجد موعد بداية ولا سعر بعد. سأراسل المسجلين في قائمة الانتظار أولًا عندما تبدأ أول مجموعة.',
+      forTitle: 'لمن هذه الدورة',
+      forText: 'لمن يبدأ مع الذكاء الاصطناعي، أو يستخدمه ولا يحصل منه على نتائج جيدة بعد.',
+      forItems: ['الموظفون', 'طلاب الجامعة', 'أصحاب المشاريع الصغيرة', 'صنّاع المحتوى'],
+      formatTitle: 'كيف تكون الدروس',
+      format: [
+        'دروس فيديو قصيرة، من 5 إلى 10 دقائق، ومهارة واحدة في كل درس',
+        'باللهجة الليبية، مع إبقاء أسماء الأدوات بالإنجليزية',
+        'مصممة لتتابعها من هاتفك',
+        'تمرين قصير في نهاية كل درس',
+        'كل برومبت أستخدمه مكتوب لك جاهزًا للنسخ',
+      ],
+      modulesTitle: 'ماذا تغطي الدورة',
+      modulesSubtitle: 'عشر وحدات، من أول برومبت إلى استخدام الذكاء الاصطناعي في عملك ودراستك ومشروعك.',
+      module: 'الوحدة',
+      modules: [
+        { title: 'ابدأ من هنا: ما هو الذكاء الاصطناعي حقًا', desc: 'الفرق بين الذكاء الاصطناعي التوليدي ومحرك البحث، والذكاء الاصطناعي الذي تستخدمه يوميًا دون أن تنتبه، والأفكار الخاطئة الشائعة، ومتى تستخدم ChatGPT أو Claude أو Gemini.' },
+        { title: 'أساسيات كتابة البرومبت', desc: 'ما هو البرومبت، والأجزاء الستة للبرومبت الجيد (الدور، المهمة، السياق، الشكل، النبرة، الحدود)، وقالب جاهز للنسخ.' },
+        { title: 'برومبتات أقوى', desc: 'النبرة والجمهور، وتعليم الذكاء الاصطناعي بالأمثلة، وإطاريّ RGISET وCOFFEE، وتحسين الإجابة بدل البدء من جديد.' },
+        { title: 'الذكاء الاصطناعي في العمل', desc: 'الإيميلات الرسمية، ومحاضر الاجتماعات من ملاحظات مبعثرة، ومذكرات القرار القصيرة، والعمل على ملفاتك.' },
+        { title: 'الدراسة والحياة اليومية من هاتفك', desc: 'مساعد دراسة يشرح لك ويختبرك، وتخطيط أسبوعك، ودفتر البرومبتات الخاص بك.' },
+        { title: 'الصور والتصميم', desc: 'كيف يصنع الذكاء الاصطناعي الصور، وكتابة برومبت الصورة، وإنشاء الصور وتعديلها، ومنشورات السوشيال ميديا والعروض السريعة.' },
+        { title: 'الفيديو القصير والصوت', desc: 'طريقة بسيطة لصناعة فيديو قصير، وبداية قوية في الثواني الأولى، والصوت العربي بالذكاء الاصطناعي والمونتاج.' },
+        { title: 'الذكاء الاصطناعي للمشاريع الصغيرة', desc: 'من الفكرة إلى خطة عمل بسيطة، وعرض بيع مقنع، وماذا يقدّم روبوت محادثة على واتساب لمحل ليبي.' },
+        { title: 'سير العمل والمهارات والوكلاء', desc: 'الخطوات من برومبت واحد إلى وكيل ذكاء اصطناعي، وربط تطبيقاتك بأمان، وكيف تعطي الوكيل مهمة.' },
+        { title: 'الأمان والتحقق والمشروع النهائي', desc: 'ما لا يجب أن تضعه أبدًا في الذكاء الاصطناعي، وكيف تتحقق مما يعطيك، وبناء مجموعة برومبتات خاصة بعملك.' },
+      ],
+      teacherTitle: 'من المدرّب',
+      teacherText: 'أنا محمد، مهندس برمجيات ومدرّب في الذكاء الاصطناعي من زوارة. هذه الدورة مبنية على دورات قدّمتها حضوريًا، فالأمثلة والتمارين جُرّبت مع مجموعات حقيقية.',
+      teacherItems: [
+        'ست دورات عملية في الذكاء الاصطناعي مع شركة المستشار في طرابلس',
+        'ورشة عن أدوات الذكاء الاصطناعي وكتابة الأوامر لصندوق تنمية الموارد البشرية بوزارة العمل (يونيو 2026)',
+        'دورة في الذكاء الاصطناعي في مركز تمازيغت (أبريل 2025)',
+        'دورات مع مراكز مجتمعية في زوارة',
+      ],
+      finalTitle: 'تحب تكون في أول مجموعة؟',
+      finalText: 'أرسل لي رسالة واحدة على واتساب وتكون في القائمة.',
     },
     contact: {
       title: 'عندك مشروع في بالك؟',
