@@ -27,10 +27,10 @@ export const content = {
       subtitle: 'Real projects, built for real people in Libya.',
       visit: 'Visit the live site',
       tussna: {
-        tag: 'Website',
+        tag: 'Website and AI chatbot',
         title: 'Tussna Roadmap for Women',
         desc: 'A bilingual platform for Libya Unites Us, an EU-supported initiative that helps Libyan women enter the job market and know their legal rights.',
-        points: ['Arabic and English', 'Laws and rights library', 'Training pages and consultation requests', 'Live chat'],
+        points: ['Arabic and English', 'Laws and rights library', 'Training pages and consultation requests', 'An AI chatbot I built for the site'],
         alt: 'Homepage of the Tussna Roadmap for Women platform',
       },
       solan: {
@@ -122,10 +122,10 @@ export const content = {
       subtitle: 'مشاريع حقيقية، لأناس حقيقيين في ليبيا.',
       visit: 'زيارة الموقع',
       tussna: {
-        tag: 'موقع إلكتروني',
+        tag: 'موقع إلكتروني وروبوت محادثة',
         title: 'منصة ليبيا تجمعنا (Tussna)',
         desc: 'منصة بلغتين لمبادرة مدعومة من الاتحاد الأوروبي، تساعد المرأة الليبية على دخول سوق العمل ومعرفة حقوقها القانونية.',
-        points: ['بالعربية والإنجليزية', 'مكتبة للقوانين والحقوق', 'صفحات للتدريب وطلب الاستشارات', 'محادثة مباشرة'],
+        points: ['بالعربية والإنجليزية', 'مكتبة للقوانين والحقوق', 'صفحات للتدريب وطلب الاستشارات', 'روبوت محادثة بالذكاء الاصطناعي بنيته للموقع'],
         alt: 'الصفحة الرئيسية لمنصة ليبيا تجمعنا',
       },
       solan: {
