@@ -1,6 +1,7 @@
 import { Toaster } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import NotFound from "@/pages/NotFound";
+import Proof from "@/pages/Proof";
 import { Route, Router as BaseRouter, Switch } from "wouter";
 import ErrorBoundary from "./components/ErrorBoundary";
 import { ThemeProvider } from "./contexts/ThemeContext";
@@ -15,6 +16,7 @@ function Router() {
       <Route path="/" component={Home} />
       <Route path="/course" component={Course} />
       <Route path="/admin" component={Admin} />
+      <Route path="/proof" component={Proof} />
       <Route path="/404" component={NotFound} />
       <Route component={NotFound} />
     </Switch>
