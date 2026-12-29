@@ -16,11 +16,12 @@ import {
   Sun,
 } from "lucide-react";
 import { motion } from "framer-motion";
-import { content, WHATSAPP_URL, GITHUB_URL, LINKEDIN_URL, TUSSNA_URL, SOLAN_URL } from "@/content";
+import { content, WHATSAPP_URL, GITHUB_URL, LINKEDIN_URL, TUSSNA_URL, SOLAN_URL, ALMUSTASHAR_URL, RPP_URL } from "@/content";
 import portrait from "@/assets/mohamed-portrait.webp";
 import tussnaEn from "@/assets/tussna.webp";
 import tussnaAr from "@/assets/tussna-ar.webp";
 import solan from "@/assets/solan.webp";
+import training from "@/assets/training.webp";
 
 export function ThemeToggle() {
   const { theme, setTheme } = useTheme();
@@ -175,7 +176,10 @@ export default function Home() {
             <motion.article {...fadeUp} className="soft-card p-8 flex flex-col">
               <Tag>{c.work.bot.tag}</Tag>
               <h3 className="text-2xl font-bold mt-2 mb-4 text-foreground">{c.work.bot.title}</h3>
-              <p className="text-muted-foreground leading-relaxed mb-8">{c.work.bot.desc}</p>
+              <p className="text-muted-foreground leading-relaxed mb-5">{c.work.bot.desc}</p>
+              <a href={ALMUSTASHAR_URL} target="_blank" rel="noopener noreferrer" className={`${linkStyle} mb-8`}>
+                {c.work.bot.visit} <ArrowUpRight className="w-4 h-4 rtl:-scale-x-100" />
+              </a>
               <div className="mt-auto rounded-2xl bg-muted border border-border p-5">
                 <p className="bg-background text-foreground rounded-2xl rounded-ss-sm px-4 py-2.5 w-fit mb-3">{c.work.bot.hello}</p>
                 <div className="flex flex-wrap gap-2">
@@ -185,6 +189,7 @@ export default function Home() {
             </motion.article>
 
             <motion.article {...fadeUp} className="soft-card p-8 flex flex-col">
+              <img src={training} alt={c.work.training.photoAlt} width={1372} height={914} loading="lazy" className="w-full rounded-2xl border border-border object-cover mb-6" />
               <Tag>{c.work.training.tag}</Tag>
               <h3 className="text-2xl font-bold mt-2 mb-4 text-foreground">{c.work.training.title}</h3>
               <p className="text-muted-foreground leading-relaxed mb-8">{c.work.training.desc}</p>
@@ -200,6 +205,17 @@ export default function Home() {
               </div>
             </motion.article>
           </div>
+
+          <motion.article {...fadeUp} className="soft-card p-8 mt-6 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+            <div>
+              <Tag>{c.work.rpp.tag}</Tag>
+              <h3 className="text-2xl font-bold mt-2 mb-2 text-foreground">{c.work.rpp.title}</h3>
+              <p className="text-muted-foreground leading-relaxed">{c.work.rpp.desc}</p>
+            </div>
+            <a href={RPP_URL} target="_blank" rel="noopener noreferrer" className={linkStyle}>
+              <Github className="w-5 h-5" /> {c.work.rpp.visit}
+            </a>
+          </motion.article>
         </div>
       </section>
 
@@ -296,4 +312,3 @@ export default function Home() {
   );
 }
 
-export function PromptLibrary() { return <div className="p-20 text-center text-foreground">Resource Library Moved to /resources</div>; }
