@@ -16,7 +16,7 @@ export const COURSE_WAITLIST_URL = `${WHATSAPP_URL}?text=${encodeURIComponent(CO
 
 export const content = {
   en: {
-    nav: { work: 'Work', services: 'Services', about: 'About', course: 'AI course', contact: 'Contact', cta: 'WhatsApp me' },
+    nav: { work: 'Work', services: 'Services', packages: 'Prices', about: 'About', course: 'AI course', contact: 'Contact', cta: 'WhatsApp me' },
     hero: {
       eyebrow: 'Mohamed Alezabi · AutomateX',
       title: 'I build websites and chatbots, and I teach people to use AI.',
@@ -80,6 +80,43 @@ export const content = {
         { title: 'We talk', desc: 'You tell me what you need, on WhatsApp or a call, and I ask the questions that matter.' },
         { title: 'I build', desc: 'I share early versions so you can see progress and ask for changes along the way.' },
         { title: 'You launch', desc: 'I put it live and show you how to use and update it.' },
+      ],
+    },
+    packages: {
+      title: 'Website packages',
+      subtitle: 'Three fixed prices, so you know the cost before we start.',
+      currency: 'LYD',
+      ask: 'Ask me about this package',
+      items: [
+        {
+          name: 'Starter',
+          desc: 'A one-page site for a shop, clinic or small business that needs to be found and reached on WhatsApp.',
+          price: '2,000',
+          features: ['One scrolling page', 'Arabic or English', 'A clean layout in your colors', 'WhatsApp, map and social links', 'Ready in 5 to 7 days', '2 rounds of changes'],
+          message: 'Hi Mohamed, I’d like to ask about the Starter website package.',
+        },
+        {
+          name: 'Business',
+          desc: 'A full site for a company, agency or organization, in Arabic and English.',
+          price: '4,000',
+          features: ['Up to 5 pages', 'Arabic and English', 'A design made for you', 'Photo gallery, contact form, basic SEO and visitor stats', 'Ready in 2 to 3 weeks', '3 rounds of changes'],
+          message: 'Hi Mohamed, I’d like to ask about the Business website package.',
+        },
+        {
+          name: 'Smart',
+          tag: 'Website and chatbot',
+          desc: 'The Business site, plus an AI chatbot that answers your customers day and night.',
+          price: '4,800',
+          features: ['Everything in Business', 'Light and dark mode', 'An AI chatbot trained on your information', 'The chatbot hands the chat to you on WhatsApp', 'Ready in 3 to 4 weeks', '3 rounds of changes, plus chatbot fixes'],
+          message: 'Hi Mohamed, I’d like to ask about the Smart website package.',
+        },
+      ],
+      notes: [
+        'Every package is built for phones first. I set up the hosting and connect your domain.',
+        'You pay for the domain and hosting yourself, at cost.',
+        'Half is paid to start and half at launch. The delivery time starts once you send your text, logo and photos.',
+        'On Smart, the chatbot’s running cost is paid monthly.',
+        'If you need something outside a package, I’ll price it before I start.',
       ],
     },
     about: {
@@ -163,7 +200,7 @@ export const content = {
     footer: '© 2026 Mohamed Alezabi · AutomateX',
   },
   ar: {
-    nav: { work: 'أعمالي', services: 'خدماتي', about: 'عني', course: 'دورة الذكاء الاصطناعي', contact: 'تواصل', cta: 'راسلني' },
+    nav: { work: 'أعمالي', services: 'خدماتي', packages: 'الأسعار', about: 'عني', course: 'دورة الذكاء الاصطناعي', contact: 'تواصل', cta: 'راسلني' },
     hero: {
       eyebrow: 'محمد العزابي · AutomateX',
       title: 'أبني المواقع وروبوتات المحادثة، وأعلّم الناس استخدام الذكاء الاصطناعي.',
@@ -227,6 +264,43 @@ export const content = {
         { title: 'نتحدث', desc: 'تخبرني بما تحتاجه على واتساب أو في مكالمة، وأسألك الأسئلة المهمة.' },
         { title: 'أبني', desc: 'أشاركك نسخًا أولية لترى التقدّم وتطلب التعديلات أولًا بأول.' },
         { title: 'نطلق', desc: 'أنشر العمل وأشرح لك كيف تستخدمه وتحدّثه.' },
+      ],
+    },
+    packages: {
+      title: 'باقات المواقع',
+      subtitle: 'ثلاث باقات بأسعار ثابتة، لتعرف التكلفة قبل أن نبدأ.',
+      currency: 'د.ل',
+      ask: 'اسألني عن هذه الباقة',
+      items: [
+        {
+          name: 'الانطلاقة',
+          desc: 'موقع من صفحة واحدة لمحل أو عيادة أو مشروع صغير، ليجدك الناس ويتواصلوا معك على واتساب.',
+          price: '2,000',
+          features: ['صفحة واحدة', 'بالعربية أو الإنجليزية', 'تصميم بسيط بألوانك', 'واتساب وخريطة وروابط التواصل الاجتماعي', 'جاهز خلال 5 إلى 7 أيام', 'جولتان من التعديلات'],
+          message: 'السلام عليكم، نبي نسأل عن باقة الانطلاقة للمواقع.',
+        },
+        {
+          name: 'الأعمال',
+          desc: 'موقع كامل لشركة أو وكالة أو مؤسسة، بالعربية والإنجليزية.',
+          price: '4,000',
+          features: ['حتى 5 صفحات', 'بالعربية والإنجليزية', 'تصميم خاص بك', 'معرض صور ونموذج تواصل وتهيئة أساسية لمحركات البحث وإحصائيات الزوار', 'جاهز خلال 2 إلى 3 أسابيع', '3 جولات من التعديلات'],
+          message: 'السلام عليكم، نبي نسأل عن باقة الأعمال للمواقع.',
+        },
+        {
+          name: 'الذكية',
+          tag: 'موقع وروبوت محادثة',
+          desc: 'موقع باقة الأعمال، ومعه روبوت محادثة بالذكاء الاصطناعي يرد على زبائنك ليلًا ونهارًا.',
+          price: '4,800',
+          features: ['كل ما في باقة الأعمال', 'وضع فاتح وداكن', 'روبوت محادثة مدرَّب على معلوماتك', 'يحوّل المحادثة إليك على واتساب', 'جاهز خلال 3 إلى 4 أسابيع', '3 جولات من التعديلات، مع ضبط الروبوت'],
+          message: 'السلام عليكم، نبي نسأل عن الباقة الذكية للمواقع.',
+        },
+      ],
+      notes: [
+        'كل الباقات مصممة للهاتف أولًا، وأتولى إعداد الاستضافة وربط النطاق.',
+        'تدفع ثمن النطاق (الدومين) والاستضافة بنفسك، بسعر التكلفة.',
+        'تدفع النصف عند البدء والنصف عند الإطلاق، وتبدأ مدة التسليم عندما ترسل النصوص والشعار والصور.',
+        'في الباقة الذكية، تُدفع تكلفة تشغيل الروبوت شهريًا.',
+        'إذا احتجت شيئًا خارج الباقات، أحدد لك سعره قبل أن أبدأ.',
       ],
     },
     about: {
