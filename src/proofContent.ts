@@ -41,7 +41,8 @@ export const proofContent = {
       subtitle: 'Open them and click around. They’re all live.',
       visit: 'Open it',
       items: [
-        { key: 'tussna', tag: 'Website and AI chatbot', title: 'Tussna Roadmap for Women', desc: 'A bilingual platform for Libya Unites Us, an EU-supported initiative for Libyan women, with a laws and rights library and an AI chatbot I built.' },
+        { key: 'tussna', tag: 'Website', title: 'Tussna Roadmap for Women', desc: 'A bilingual platform for Libya Unites Us, an EU-supported initiative for Libyan women, with a laws and rights library and training pages.' },
+        { key: 'tussnaBot', tag: 'AI chatbot', title: 'Tussna chatbot', desc: 'The AI chatbot I built for the Tussna Roadmap for Women site, so visitors can ask their questions right on the site.' },
         { key: 'solan', tag: 'Website', title: 'Solan Travel Libya', desc: 'A travel site for a tourism company in Zuwara, built around the client’s own photos, with booking over WhatsApp.' },
         { key: 'bot', tag: 'Chatbot', title: 'Almustashar chatbot', desc: 'A website chatbot for Almustashar Digital that explains services and courses, takes quote requests and books consultations.' },
       ],
@@ -81,7 +82,8 @@ export const proofContent = {
       subtitle: 'افتحها وجرّبها بنفسك. كلها تعمل الآن.',
       visit: 'افتح الموقع',
       items: [
-        { key: 'tussna', tag: 'موقع إلكتروني وروبوت محادثة', title: 'منصة ليبيا تجمعنا (Tussna)', desc: 'منصة بلغتين لمبادرة مدعومة من الاتحاد الأوروبي لدعم المرأة الليبية، فيها مكتبة للقوانين والحقوق وروبوت محادثة بالذكاء الاصطناعي بنيته.' },
+        { key: 'tussna', tag: 'موقع إلكتروني', title: 'منصة ليبيا تجمعنا (Tussna)', desc: 'منصة بلغتين لمبادرة مدعومة من الاتحاد الأوروبي لدعم المرأة الليبية، فيها مكتبة للقوانين والحقوق وصفحات للتدريب.' },
+        { key: 'tussnaBot', tag: 'روبوت محادثة بالذكاء الاصطناعي', title: 'روبوت محادثة Tussna', desc: 'روبوت المحادثة بالذكاء الاصطناعي الذي بنيته لمنصة ليبيا تجمعنا، ليطرح الزوار أسئلتهم مباشرة على الموقع.' },
         { key: 'solan', tag: 'موقع إلكتروني', title: 'سولان للسياحة', desc: 'موقع لشركة سياحة في زوارة، مبني على صور العميل نفسه، والحجز عبر واتساب.' },
         { key: 'bot', tag: 'روبوت محادثة', title: 'روبوت محادثة المستشار', desc: 'روبوت محادثة لموقع شركة المستشار يعرّف بالخدمات والدورات، ويستقبل طلبات عروض الأسعار، ويحجز الاستشارات.' },
       ],

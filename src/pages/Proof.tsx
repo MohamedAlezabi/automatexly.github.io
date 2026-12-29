@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 import { Link } from "wouter";
 import { motion } from "framer-motion";
-import { ArrowLeft, ArrowUpRight, MessageSquare, Quote } from "lucide-react";
+import { ArrowLeft, ArrowUpRight, MessageSquare, Quote, Bot } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { LanguageToggle } from "@/components/LanguageToggle";
 import { Button } from "@/components/ui/button";
@@ -33,6 +33,7 @@ export default function Proof() {
 
   const builtMeta: Record<string, { url: string; image?: string }> = {
     tussna: { url: TUSSNA_URL, image: language === "ar" ? tussnaAr : tussnaEn },
+    tussnaBot: { url: TUSSNA_URL },
     solan: { url: SOLAN_URL, image: solan },
     bot: { url: ALMUSTASHAR_URL },
   };
@@ -102,7 +103,7 @@ export default function Proof() {
             <h2 className="text-3xl md:text-5xl font-bold tracking-tight text-foreground">{c.built.title}</h2>
             <p className="text-lg md:text-xl text-muted-foreground mt-4">{c.built.subtitle}</p>
           </div>
-          <div className="grid md:grid-cols-3 gap-6">
+          <div className="grid md:grid-cols-2 gap-6">
             {c.built.items.map((b) => {
               const meta = builtMeta[b.key];
               return (
@@ -110,6 +111,11 @@ export default function Proof() {
                   {meta.image ? (
                     <a href={meta.url} target="_blank" rel="noopener noreferrer" className="block bg-muted">
                       <img src={meta.image} alt={b.title} width={1372} height={758} loading="lazy" className="w-full aspect-[16/9] object-cover object-left-top rtl:object-right-top" />
+                    </a>
+                  ) : b.key === "tussnaBot" ? (
+                    <a href={meta.url} target="_blank" rel="noopener noreferrer" className="aspect-[16/9] bg-muted flex flex-col items-center justify-center gap-3 p-6">
+                      <span className="w-16 h-16 rounded-2xl bg-primary/15 text-primary flex items-center justify-center"><Bot className="w-8 h-8" /></span>
+                      <span dir="ltr" className="text-sm font-semibold text-foreground">Tussna Roadmap for Women</span>
                     </a>
                   ) : (
                     <div className="aspect-[16/9] bg-muted flex items-center justify-center p-6">
