@@ -15,6 +15,7 @@ import {
   Moon,
   Sun,
   Download,
+  Check,
 } from "lucide-react";
 import { motion } from "framer-motion";
 import { Link } from "wouter";
@@ -105,6 +106,7 @@ export default function Home() {
   const navLinks = [
     { href: "#work", label: c.nav.work },
     { href: "#services", label: c.nav.services },
+    { href: "#packages", label: c.nav.packages },
     { href: "#about", label: c.nav.about },
     { href: `${import.meta.env.BASE_URL}proof`, label: language === "ar" ? "شواهد" : "Proof" },
     { href: "#contact", label: c.nav.contact },
@@ -117,7 +119,7 @@ export default function Home() {
       <header className="sticky top-0 z-50 bg-background/85 backdrop-blur-md border-b border-border">
         <nav className="container max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
           <Logo />
-          <div className="hidden md:flex items-center gap-8">
+          <div className="hidden lg:flex items-center gap-6">
             {navLinks.map((l) => (
               <a key={l.href} href={l.href} className="text-sm font-medium text-foreground/70 hover:text-foreground transition-colors">{l.label}</a>
             ))}
@@ -129,13 +131,13 @@ export default function Home() {
             <Button asChild size="sm" className="hidden sm:inline-flex rounded-full font-semibold">
               <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer">{c.nav.cta}</a>
             </Button>
-            <Button variant="ghost" size="icon" className="md:hidden rounded-full" aria-label="Menu" aria-expanded={menuOpen} onClick={() => setMenuOpen((o) => !o)}>
+            <Button variant="ghost" size="icon" className="lg:hidden rounded-full" aria-label="Menu" aria-expanded={menuOpen} onClick={() => setMenuOpen((o) => !o)}>
               {menuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
             </Button>
           </div>
         </nav>
         {menuOpen && (
-          <div className="md:hidden border-t border-border bg-background px-4 py-3 flex flex-col">
+          <div className="lg:hidden border-t border-border bg-background px-4 py-3 flex flex-col">
             {navLinks.map((l) => (
               <a key={l.href} href={l.href} onClick={() => setMenuOpen(false)} className="py-3 font-medium text-foreground">{l.label}</a>
             ))}
@@ -277,6 +279,52 @@ export default function Home() {
               </motion.li>
             ))}
           </ol>
+        </div>
+      </section>
+
+      {/* Packages */}
+      <section id="packages" className="py-20 md:py-28 scroll-mt-16">
+        <div className="container max-w-6xl mx-auto px-4">
+          <SectionTitle title={c.packages.title} subtitle={c.packages.subtitle} />
+          <div className="grid lg:grid-cols-3 gap-6">
+            {c.packages.items.map((pk) => {
+              const featured = "tag" in pk;
+              return (
+                <motion.article
+                  key={pk.name}
+                  {...fadeUp}
+                  className={`soft-card p-8 flex flex-col ${featured ? "border-primary/50" : ""}`}
+                >
+                  <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-2 mb-3">
+                    <h3 className="text-2xl font-bold text-foreground">{pk.name}</h3>
+                    {"tag" in pk && (
+                      <span className="text-xs font-semibold text-primary bg-primary/10 rounded-full px-3 py-1">{pk.tag}</span>
+                    )}
+                  </div>
+                  <p className="text-muted-foreground leading-relaxed mb-6">{pk.desc}</p>
+                  <p className="mb-6 flex items-baseline gap-2">
+                    <span dir="ltr" className="text-4xl font-bold tracking-tight text-foreground">{pk.price}</span>
+                    <span className="text-lg font-semibold text-muted-foreground">{c.packages.currency}</span>
+                  </p>
+                  <ul className="space-y-3 mb-8">
+                    {pk.features.map((f) => (
+                      <li key={f} className="flex gap-3 text-foreground/80">
+                        <Check className="w-5 h-5 text-primary shrink-0 mt-0.5" /> <span>{f}</span>
+                      </li>
+                    ))}
+                  </ul>
+                  <Button asChild variant={featured ? "default" : "outline"} className="mt-auto h-11 rounded-full font-semibold">
+                    <a href={`${WHATSAPP_URL}?text=${encodeURIComponent(pk.message)}`} target="_blank" rel="noopener noreferrer">
+                      <MessageSquare className="w-4 h-4 me-2" /> {c.packages.ask}
+                    </a>
+                  </Button>
+                </motion.article>
+              );
+            })}
+          </div>
+          <motion.ul {...fadeUp} className="mt-10 grid sm:grid-cols-2 gap-x-10 gap-y-3 text-muted-foreground list-disc ps-5 marker:text-primary">
+            {c.packages.notes.map((n) => <li key={n}>{n}</li>)}
+          </motion.ul>
         </div>
       </section>
 
