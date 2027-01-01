@@ -1,0 +1,127 @@
+// Text for the /prompts store page, in Arabic and English.
+// The 15 free prompts are written in Libyan Arabic for both languages; only the titles change.
+// Premium prompts live in Supabase (table premium_prompts), never in this public repo.
+
+import { WHATSAPP_URL } from '@/content';
+
+export type FreePrompt = { titleAr: string; titleEn: string; category: 'daily' | 'data' | 'content' | 'thinking'; body: string };
+
+export const FREE_PROMPTS: FreePrompt[] = [
+  { category: 'daily', titleAr: 'إيميل رسمي', titleEn: 'Formal email', body: 'اكتبلي إيميل رسمي بالعربي لـ [الجهة] نطلب فيه [الطلب]. خليه قصير، محترم، وفي آخره سطر شكر.' },
+  { category: 'daily', titleAr: 'رد على رسالة', titleEn: 'Reply to a message', body: 'هذي رسالة وصلتني: [الصق الرسالة]. اكتبلي رد مهذب ومختصر نقول فيه [شنو تبي تقول].' },
+  { category: 'daily', titleAr: 'تلخيص', titleEn: 'Summary', body: 'لخصلي هذا النص في 5 نقاط واضحة، وقولي شنو المطلوب مني في الآخر: [الصق النص].' },
+  { category: 'daily', titleAr: 'محضر اجتماع', titleEn: 'Meeting minutes', body: 'هذي ملاحظاتي من الاجتماع: [الملاحظات]. رتبها في محضر: الحضور، اللي اتقرر، المهام وعلى من، والمواعيد.' },
+  { category: 'daily', titleAr: 'ترجمة', titleEn: 'Translation', body: 'ترجم هذا للإنجليزي بلغة شغل طبيعية، مش ترجمة حرفية: [النص].' },
+  { category: 'data', titleAr: 'معادلة Excel', titleEn: 'Excel formula', body: 'عندي جدول فيه [الأعمدة]. نبي معادلة Excel تحسب [شنو تبي]. فسرلي وين نحطها خطوة بخطوة.' },
+  { category: 'data', titleAr: 'ترتيب بيانات', titleEn: 'Tidy up data', body: 'رتبلي هذي البيانات في جدول بالأعمدة [الأعمدة]: [الصق البيانات].' },
+  { category: 'data', titleAr: 'تقرير شهري', titleEn: 'Monthly report', body: 'هذي أرقام الشهر: [الأرقام]. اكتبلي تقرير قصير: شنو تحسن، شنو نقص، وتوصيتين.' },
+  { category: 'content', titleAr: 'بوست فيسبوك', titleEn: 'Facebook post', body: 'اكتبلي بوست فيسبوك قصير عن [الموضوع] لجمهور ليبي. بلغة بسيطة، بدون مبالغة، وفي آخره سؤال للمتابعين.' },
+  { category: 'content', titleAr: 'أفكار محتوى', titleEn: 'Content ideas', body: 'عطيني 10 أفكار بوستات لـ [النشاط أو الصفحة] على شهر كامل، فكرة لكل أسبوعين يومين.' },
+  { category: 'content', titleAr: 'إعلان وظيفة', titleEn: 'Job ad', body: 'اكتبلي إعلان وظيفة لـ [المسمى] في [المدينة]: المهام، الشروط، وكيف يقدّموا.' },
+  { category: 'thinking', titleAr: 'شرح موضوع صعب', titleEn: 'Explain a hard topic', body: 'اشرحلي [الموضوع] كأني أول مرة نسمع بيه، بأمثلة من حياتنا في ليبيا.' },
+  { category: 'thinking', titleAr: 'خطة', titleEn: 'A plan', body: 'نبي نوصل لـ [الهدف] في [المدة]. حطلي خطة أسبوع بأسبوع، واقعية ومش مبالغ فيها.' },
+  { category: 'thinking', titleAr: 'قرار', titleEn: 'A decision', body: 'محتار بين [الخيار الأول] و[الخيار الثاني]. اسألني 5 أسئلة تساعدني نقرر، وبعدين قولي رأيك بصراحة.' },
+  { category: 'thinking', titleAr: 'راجع شغلي', titleEn: 'Review my work', body: 'هذا [إيميل أو تقرير أو CV] كتبته: [الصقه]. قولي 3 أشياء نحسنها، وبعدين عطيني نسخة محسنة.' },
+];
+
+// Star packs sold by hand. Prices are suggestions until Mo sets them.
+export const STAR_PACKS = [
+  { stars: 50, priceLyd: 10 },
+  { stars: 120, priceLyd: 20 },
+];
+
+export function starPackUrl(stars: number, priceLyd: number, email?: string) {
+  const msg = `السلام عليكم، نبي نشري باقة ${stars} نجمة بـ ${priceLyd} دينار من متجر البرومبتات.${email ? ` إيميل حسابي: ${email}` : ''}`;
+  return `${WHATSAPP_URL}?text=${encodeURIComponent(msg)}`;
+}
+
+export const promptsText = {
+  en: {
+    pageTitle: 'AI prompt library · Mohamed Alezabi',
+    back: 'Back to the main page',
+    eyebrow: 'Prompt library',
+    title: 'Ready AI prompts, in Libyan Arabic.',
+    text: 'Copy a prompt, change what’s in the brackets, and paste it into ChatGPT, Claude or Gemini. The free ones are open to everyone. Sign up to get stars and open the premium ones.',
+    freeTitle: 'Free prompts',
+    freeSubtitle: '15 prompts I give to everyone who joins my trainings.',
+    categories: { daily: 'Daily work', data: 'Numbers and tables', content: 'Content and social media', thinking: 'Learning and thinking' },
+    copy: 'Copy',
+    copied: 'Copied',
+    premiumTitle: 'Premium prompts',
+    premiumSubtitle: 'Longer, tested prompts for real work. Open each one with stars.',
+    premiumEmpty: 'New premium prompts are coming soon.',
+    premiumOffline: 'Premium prompts aren’t available right now.',
+    open: 'Open',
+    stars: 'stars',
+    star: 'stars',
+    notEnough: 'You need more stars for this one. Invite a friend or buy a pack.',
+    signInFirst: 'Sign up or sign in to open premium prompts.',
+    walletTitle: 'Your stars',
+    walletSignedOut: 'Sign up free and get 5 stars. Every friend who joins with your link gets you 10 more.',
+    email: 'Email',
+    password: 'Password (6 characters or more)',
+    signUp: 'Sign up',
+    signIn: 'Sign in',
+    haveAccount: 'Already have an account? Sign in',
+    noAccount: 'New here? Sign up',
+    signOut: 'Sign out',
+    checkEmail: 'Check your email to confirm your account, then come back and sign in.',
+    inviteTitle: 'Your invite link',
+    inviteText: 'Share it. When a friend signs up, you get 10 stars and they get 5 extra.',
+    invited: 'Friends who joined',
+    copyLink: 'Copy link',
+    referralOk: 'Your invite was counted. You got 5 extra stars.',
+    buyTitle: 'Buy stars',
+    buyText: 'Pay by cash, bank transfer or phone credit. Send me a WhatsApp message and I’ll add the stars to your account.',
+    buy: 'Order on WhatsApp',
+    lyd: 'LYD',
+    courseTitle: 'Want to learn this properly?',
+    courseText: 'My online AI course teaches you to write prompts like these yourself.',
+    courseCta: 'See the course',
+    error: 'Something went wrong. Try again.',
+  },
+  ar: {
+    pageTitle: 'مكتبة أوامر الذكاء الاصطناعي · محمد العزابي',
+    back: 'الرجوع للصفحة الرئيسية',
+    eyebrow: 'مكتبة الأوامر',
+    title: 'أوامر جاهزة للذكاء الاصطناعي، بالليبي.',
+    text: 'انسخ الأمر، بدّل اللي بين القوسين، وحطه في ChatGPT أو Claude أو Gemini. الأوامر المجانية مفتوحة للكل، وسجّل باش تاخذ نجوم وتفتح الأوامر المميزة.',
+    freeTitle: 'أوامر مجانية',
+    freeSubtitle: '15 أمر نعطيهم لكل اللي يحضروا دوراتي.',
+    categories: { daily: 'الشغل اليومي', data: 'الأرقام والجداول', content: 'المحتوى والسوشيال ميديا', thinking: 'التعلم والتفكير' },
+    copy: 'نسخ',
+    copied: 'تم النسخ',
+    premiumTitle: 'أوامر مميزة',
+    premiumSubtitle: 'أوامر أطول ومجربة لشغل حقيقي. كل واحد تفتحه بالنجوم.',
+    premiumEmpty: 'أوامر مميزة جديدة جاية قريب.',
+    premiumOffline: 'الأوامر المميزة مش متاحة توا.',
+    open: 'افتح',
+    stars: 'نجوم',
+    star: 'نجمة',
+    notEnough: 'تحتاج نجوم أكثر لهذا الأمر. ادعي صاحبك أو اشري باقة.',
+    signInFirst: 'سجّل أو ادخل لحسابك باش تفتح الأوامر المميزة.',
+    walletTitle: 'نجومك',
+    walletSignedOut: 'سجّل مجانًا وخوذ 5 نجوم. كل صاحب يسجّل برابطك يعطيك 10 نجوم زيادة.',
+    email: 'الإيميل',
+    password: 'كلمة السر (6 حروف أو أكثر)',
+    signUp: 'سجّل',
+    signIn: 'دخول',
+    haveAccount: 'عندك حساب؟ ادخل',
+    noAccount: 'جديد؟ سجّل',
+    signOut: 'خروج',
+    checkEmail: 'شوف إيميلك وأكّد حسابك، وبعدين ارجع وادخل.',
+    inviteTitle: 'رابط الدعوة متاعك',
+    inviteText: 'شاركه. كل ما صاحبك يسجّل، تاخذ 10 نجوم وهو ياخذ 5 زيادة.',
+    invited: 'أصحاب سجّلوا برابطك',
+    copyLink: 'انسخ الرابط',
+    referralOk: 'الدعوة اتحسبت. خذيت 5 نجوم زيادة.',
+    buyTitle: 'اشري نجوم',
+    buyText: 'ادفع كاش أو تحويل بنكي أو رصيد. ابعتلي على واتساب ونزيدلك النجوم في حسابك.',
+    buy: 'اطلب على واتساب',
+    lyd: 'دينار',
+    courseTitle: 'تبي تتعلم هذا صح؟',
+    courseText: 'دورتي أونلاين في الذكاء الاصطناعي تعلمك تكتب أوامر زي هذي بروحك.',
+    courseCta: 'شوف الدورة',
+    error: 'صار خطأ. جرب مرة ثانية.',
+  },
+};
