@@ -16,7 +16,7 @@ export const COURSE_WAITLIST_URL = `${WHATSAPP_URL}?text=${encodeURIComponent(CO
 
 export const content = {
   en: {
-    nav: { work: 'Work', services: 'Services', packages: 'Prices', about: 'About', course: 'AI course', contact: 'Contact', cta: 'WhatsApp me' },
+    nav: { work: 'Work', services: 'Services', packages: 'Prices', about: 'About', course: 'AI course', prompts: 'Prompt store', contact: 'Contact', cta: 'WhatsApp me' },
     hero: {
       eyebrow: 'Mohamed Alezabi · AutomateX',
       title: 'I build websites and chatbots, and I teach people to use AI.',
@@ -140,6 +140,12 @@ export const content = {
         { role: 'Professional Foundations', org: 'ALX', when: '2026' },
       ],
     },
+    promptsTeaser: {
+      tag: 'New',
+      title: 'AI prompt store, in Libyan Arabic',
+      desc: '15 free prompts for work, study and social media, plus 43 premium ones you open with stars. Sign up free and get 5 stars to start.',
+      link: 'Open the prompt store',
+    },
     course: {
       pageTitle: 'Online AI course waitlist · Mohamed Alezabi',
       back: 'Back to the main page',
@@ -200,7 +206,7 @@ export const content = {
     footer: '© 2026 Mohamed Alezabi · AutomateX',
   },
   ar: {
-    nav: { work: 'أعمالي', services: 'خدماتي', packages: 'الأسعار', about: 'عني', course: 'دورة الذكاء الاصطناعي', contact: 'تواصل', cta: 'راسلني' },
+    nav: { work: 'أعمالي', services: 'خدماتي', packages: 'الأسعار', about: 'عني', course: 'دورة الذكاء الاصطناعي', prompts: 'متجر الأوامر', contact: 'تواصل', cta: 'راسلني' },
     hero: {
       eyebrow: 'محمد العزابي · AutomateX',
       title: 'أبني المواقع وروبوتات المحادثة، وأعلّم الناس استخدام الذكاء الاصطناعي.',
@@ -323,6 +329,12 @@ export const content = {
         { role: 'دبلوم عالٍ في هندسة البرمجيات', org: 'المعهد العالي للعلوم والتقنية', when: '2025' },
         { role: 'برنامج الأسس المهنية', org: 'ALX', when: '2026' },
       ],
+    },
+    promptsTeaser: {
+      tag: 'جديد',
+      title: 'متجر أوامر الذكاء الاصطناعي، بالليبي',
+      desc: '15 أمر مجاني للشغل والدراسة والسوشيال ميديا، و43 أمر مميز تفتحهم بالنجوم. سجّل مجانًا وخوذ 5 نجوم تبدأ بيهم.',
+      link: 'افتح متجر الأوامر',
     },
     course: {
       pageTitle: 'قائمة انتظار دورة الذكاء الاصطناعي أونلاين · محمد العزابي',

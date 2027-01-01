@@ -124,6 +124,7 @@ export default function Home() {
               <a key={l.href} href={l.href} className="text-sm font-medium text-foreground/70 hover:text-foreground transition-colors">{l.label}</a>
             ))}
             <Link href="/course" className="text-sm font-medium text-foreground/70 hover:text-foreground transition-colors">{c.nav.course}</Link>
+            <Link href="/prompts" className="text-sm font-medium text-primary hover:text-primary/80 transition-colors">{c.nav.prompts}</Link>
           </div>
           <div className="flex items-center gap-1 sm:gap-2">
             <ThemeToggle />
@@ -142,6 +143,7 @@ export default function Home() {
               <a key={l.href} href={l.href} onClick={() => setMenuOpen(false)} className="py-3 font-medium text-foreground">{l.label}</a>
             ))}
             <Link href="/course" className="py-3 font-medium text-foreground">{c.nav.course}</Link>
+            <Link href="/prompts" className="py-3 font-semibold text-primary">{c.nav.prompts}</Link>
             <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="py-3 font-semibold text-primary">{c.nav.cta}</a>
           </div>
         )}
@@ -230,6 +232,17 @@ export default function Home() {
             <a href={RPP_URL} target="_blank" rel="noopener noreferrer" className={linkStyle}>
               <Github className="w-5 h-5" /> {c.work.rpp.visit}
             </a>
+          </motion.article>
+
+          <motion.article {...fadeUp} className="soft-card hero-wash p-8 mt-6 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+            <div className="max-w-2xl">
+              <Tag>{c.promptsTeaser.tag}</Tag>
+              <h3 className="text-2xl font-bold mt-2 mb-2 text-foreground">{c.promptsTeaser.title}</h3>
+              <p className="text-muted-foreground leading-relaxed">{c.promptsTeaser.desc}</p>
+            </div>
+            <Link href="/prompts" className={linkStyle + " shrink-0"}>
+              {c.promptsTeaser.link} <ArrowUpRight className="w-4 h-4 rtl:-scale-x-100" />
+            </Link>
           </motion.article>
 
           <motion.article {...fadeUp} className="soft-card hero-wash p-8 mt-6 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
