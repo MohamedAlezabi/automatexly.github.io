@@ -66,7 +66,7 @@ REVOKE INSERT, UPDATE, DELETE ON public.referrals FROM anon, authenticated;
 
 -- Rules, in one place so they are easy to change.
 CREATE OR REPLACE FUNCTION public.store_rule(rule TEXT) RETURNS INTEGER
-LANGUAGE sql IMMUTABLE AS $$
+LANGUAGE sql IMMUTABLE SET search_path = public AS $$
   SELECT CASE rule
     WHEN 'welcome' THEN 5            -- stars for signing up
     WHEN 'referrer' THEN 10          -- stars for the person who invited
