@@ -16,10 +16,11 @@ import {
   Sun,
   Download,
   Check,
+  ExternalLink,
 } from "lucide-react";
 import { motion } from "framer-motion";
 import { Link } from "wouter";
-import { content, COURSE_WAITLIST_URL, WHATSAPP_URL, GITHUB_URL, LINKEDIN_URL, TUSSNA_URL, SOLAN_URL, ALMUSTASHAR_URL, RPP_URL, CV_URL } from "@/content";
+import { content, COURSE_WAITLIST_URL, WHATSAPP_URL, GITHUB_URL, LINKEDIN_URL, TUSSNA_URL, SOLAN_URL, ALMUSTASHAR_URL, RPP_URL, CV_URL, FIVERR_GIGS, FIVERR_PROFILE_URL } from "@/content";
 import portrait from "@/assets/mohamed-portrait.webp";
 import tussnaEn from "@/assets/tussna.webp";
 import tussnaAr from "@/assets/tussna-ar.webp";
@@ -107,6 +108,7 @@ export default function Home() {
     { href: "#work", label: c.nav.work },
     { href: "#services", label: c.nav.services },
     { href: "#packages", label: c.nav.packages },
+    { href: "#fiverr", label: "Fiverr" },
     { href: "#about", label: c.nav.about },
     { href: `${import.meta.env.BASE_URL}proof`, label: language === "ar" ? "شواهد" : "Proof" },
     { href: "#contact", label: c.nav.contact },
@@ -338,6 +340,33 @@ export default function Home() {
           <motion.ul {...fadeUp} className="mt-10 grid sm:grid-cols-2 gap-x-10 gap-y-3 text-muted-foreground list-disc ps-5 marker:text-primary">
             {c.packages.notes.map((n) => <li key={n}>{n}</li>)}
           </motion.ul>
+        </div>
+      </section>
+
+      {/* Fiverr */}
+      <section id="fiverr" className="py-20 md:py-28 bg-muted/60 border-y border-border scroll-mt-16">
+        <div className="container max-w-6xl mx-auto px-4">
+          <SectionTitle title={c.fiverr.title} subtitle={c.fiverr.subtitle} />
+          <div className="grid md:grid-cols-3 gap-6">
+            {c.fiverr.items.map((g, i) => (
+              <motion.article key={g.name} {...fadeUp} className="soft-card p-8 flex flex-col">
+                <h3 className="text-xl font-bold text-foreground mb-3">{g.name}</h3>
+                <p className="text-muted-foreground leading-relaxed mb-6">{g.desc}</p>
+                <p className="mb-6 flex items-baseline gap-2">
+                  <span className="text-sm font-semibold text-muted-foreground">{c.fiverr.from}</span>
+                  <span dir="ltr" className="text-3xl font-bold tracking-tight text-foreground">{g.price}</span>
+                </p>
+                <Button asChild variant="outline" className="mt-auto h-11 rounded-full font-semibold">
+                  <a href={FIVERR_GIGS[i]} target="_blank" rel="noopener noreferrer">
+                    <ExternalLink className="w-4 h-4 me-2" /> {c.fiverr.cta}
+                  </a>
+                </Button>
+              </motion.article>
+            ))}
+          </div>
+          <motion.div {...fadeUp} className="mt-8 text-center">
+            <a className={`${linkStyle} justify-center`} href={FIVERR_PROFILE_URL} target="_blank" rel="noopener noreferrer">fiverr.com/moeazzabi <ArrowUpRight className="w-4 h-4" /></a>
+          </motion.div>
         </div>
       </section>
 

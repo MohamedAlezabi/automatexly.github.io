@@ -8,6 +8,12 @@ export const ALMUSTASHAR_URL = 'https://almustashar-digital.com/';
 export const RPP_URL = 'https://github.com/MohamedAlezabi/Reverse-Prompting-Protocol';
 export const TUSSNA_URL = 'https://www.tussnaroadmap4women.com/';
 export const SOLAN_URL = 'https://solan-tourism.vercel.app/';
+export const FIVERR_PROFILE_URL = 'https://www.fiverr.com/moeazzabi';
+export const FIVERR_GIGS = [
+  'https://www.fiverr.com/moeazzabi/build-a-modern-website-for-your-small-business',
+  'https://www.fiverr.com/moeazzabi/add-an-ai-chatbot-to-your-website-for-customer-support',
+  'https://www.fiverr.com/moeazzabi/set-up-chatgpt-and-ai-automations-for-your-small-business',
+];
 export const CV_URL = `${import.meta.env.BASE_URL}Mohamed-Alezabi-CV.pdf`;
 
 // The waitlist button opens WhatsApp with this message ready to send.
@@ -117,6 +123,17 @@ export const content = {
         'Half is paid to start and half at launch. The delivery time starts once you send your text, logo and photos.',
         'On Smart, the chatbot’s running cost is paid monthly.',
         'If you need something outside a package, I’ll price it before I start.',
+      ],
+    },
+    fiverr: {
+      title: 'Hire me on Fiverr',
+      subtitle: 'Outside Libya? Order with Fiverr’s protected payments, in USD.',
+      from: 'From',
+      cta: 'Order on Fiverr',
+      items: [
+        { name: 'Business website', desc: 'A modern, fast site for your small business, made to work on phones.', price: '$80' },
+        { name: 'AI chatbot', desc: 'An AI chatbot on your website that answers your customers day and night.', price: '$50' },
+        { name: 'ChatGPT setup', desc: 'ChatGPT and simple AI automations set up for your team, with a training call.', price: '$40' },
       ],
     },
     about: {
@@ -307,6 +324,17 @@ export const content = {
         'تدفع النصف عند البدء والنصف عند الإطلاق، وتبدأ مدة التسليم عندما ترسل النصوص والشعار والصور.',
         'في الباقة الذكية، تُدفع تكلفة تشغيل الروبوت شهريًا.',
         'إذا احتجت شيئًا خارج الباقات، أحدد لك سعره قبل أن أبدأ.',
+      ],
+    },
+    fiverr: {
+      title: 'اطلبني على Fiverr',
+      subtitle: 'برّا ليبيا؟ اطلب عن طريق Fiverr والدفع محمي، بالدولار.',
+      from: 'من',
+      cta: 'اطلب على Fiverr',
+      items: [
+        { name: 'موقع لشركتك', desc: 'موقع حديث وسريع لمشروعك الصغير، يشتغل مزبوط على الموبايل.', price: '$80' },
+        { name: 'شات بوت ذكاء اصطناعي', desc: 'شات بوت في موقعك يرد على زبائنك ليل ونهار.', price: '$50' },
+        { name: 'إعداد ChatGPT', desc: 'نجهزلك ChatGPT وأتمتة بسيطة لفريقك، مع جلسة تدريب.', price: '$40' },
       ],
     },
     about: {
